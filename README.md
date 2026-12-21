@@ -34,5 +34,7 @@ Anyway, I would love people's opinions on this mod! Would you guys be interested
 or should I make a mod that removes those and keeps everything else? Let me know!
 
 Credits:
+
 Created using Metedit by SnowBro
+
 Music edited with Metroid Tuner by Snarfblam
